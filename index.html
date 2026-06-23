@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>ЖК Новый Горизонт</title>
+  <link rel='stylesheet' href='css/style.css'>
+</head>
+<body>
+
+  <div style="background-image: linear-gradient(to right, rgba(9, 5, 47, .85) 0%, rgba(49, 29, 94, .85) 100%), url(images/1.jpg); background-size: cover; background-position: center;">
+  <!-- ШАПКА -->
+  <header class='header'>
+    <div class='container'>
+      <div class='logo'>ЖК Новый Горизонт</div>
+      <button class='burger' id='burger'>☰</button>
+      <nav class='nav' id='nav'>
+        <a href='#flats'>Квартиры</a>
+        <a href='#form'>Заявка</a>
+        <a href='#footer'>Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class='hero'>
+    <div class='container'>
+      <h1>Живите там, где мечтали</h1>
+      <p>Квартиры от 45 м² в новом квартале с развитой инфраструктурой</p>
+      <a href='#form' class='btn'>Узнать цену</a>
+    </div>
+  </section>
+  </div>
+
+  <!-- КВАРТИРЫ -->
+  <section class='flats' id='flats'>
+    <div class='container'>
+      <h2>Планировки</h2>
+      <div class='filter'>
+        <button class='filter-btn active' data-filter='all'>Все</button>
+        <button class='filter-btn' data-filter='1'>1-комн.</button>
+        <button class='filter-btn' data-filter='2'>2-комн.</button>
+        <button class='filter-btn' data-filter='3'>3-комн.</button>
+      </div>
+      <div class='cards' id='cards'></div>
+    </div>
+  </section>
+
+  <!-- ФОРМА -->
+  <section class='form-section' id='form'>
+    <div class='container'>
+      <h2>Оставить заявку</h2>
+      <div class='form-wrap'>
+        <div class='field'>
+          <label for='name'>Ваше имя</label>
+          <input type='text' id='name' placeholder='Иван Иванов'>
+          <span class='error' id='nameError'></span>
+        </div>
+        <div class='field'>
+          <label for='phone'>Телефон</label>
+          <input type='tel' id='phone' placeholder='+7 (999) 000-00-00'>
+          <span class='error' id='phoneError'></span>
+        </div>
+        <button class='btn' id='submitBtn'>Отправить заявку</button>
+        <div class='success' id='success'>
+           Заявка принята! Мы свяжемся с вами в ближайшее время.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОДВАЛ -->
+  <footer class='footer' id='footer'>
+    <div class='container'>
+      <p>ЖК Новый Горизонт &copy; 2026</p>
+      <p>Телефон: +7 (3452) 00-00-00 &nbsp;|&nbsp; г. Тюмень, ул. Строителей, 1</p>
+    </div>
+  </footer>
+
+  <button class='scroll-top' id='scrollTop'>↑</button>
+  <script src='js/main.js'></script>
+</body>
